@@ -2,7 +2,7 @@
 
 Python est un langage de programmation interprété, multiparadigme et multiplateformes. Il favorise la programmation impérative structurée, fonctionnelle et orientée objet. Il est doté d'un typage dynamique fort, d'une gestion automatique de la mémoire par ramasse-miettes et d'un système de gestion d'exceptions.
 
-[text](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
+[Mémento Python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
 
 # Installation IDE
 
