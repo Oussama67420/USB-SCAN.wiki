@@ -2,7 +2,8 @@
 
 Python est un langage de programmation interprété, multiparadigme et multiplateformes. Il favorise la programmation impérative structurée, fonctionnelle et orientée objet. Il est doté d'un typage dynamique fort, d'une gestion automatique de la mémoire par ramasse-miettes et d'un système de gestion d'exceptions.
 
-[Mémento Python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf):
+[text](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
+
 # Installation IDE
 
 Tout d'abord il faut en choisir un. J'ai pris VS Code. Maintenant on lance l’installateur et on suis les instructions, cocher "Ajouter à PATH" (Windows) pour un accès facile. Si nous utilisons VS Code nous allons avoir besoins des extensions Python: on peut les retrouvés dans l'onglet dédiés au extensions en cherchant "Python" dans la barre de recherche.
