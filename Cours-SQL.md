@@ -4,6 +4,6 @@ Le langage SQL (Structured Query Language) est un langage de requête populaire 
 
 [Site Officiel SQLite](https://sqlite.org/)
 
-[Mémento SQL](file:///C:/Users/eleves/Downloads/Memento-SQL.pdf)
+[Mémento SQL](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://antoinepernot.fr/articles/memento-sql&ved=2ahUKEwjnqcWe5aGSAxW_OfsDHXRaApEQFnoECB8QAQ&usg=AOvVaw3Q1fmksSsATqhu6Cu99gjV)
 
 [Mémento SQLite Python](file:///C:/Users/eleves/Downloads/Memento-Python.pdf)
