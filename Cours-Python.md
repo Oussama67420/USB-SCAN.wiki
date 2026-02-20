@@ -27,8 +27,13 @@ Explication simple de programmation objet : c'est comme un model de CV auquel ch
 La programmation objet regroupe les donné et les actions
 
 EXEMPLE RAPIDE
+```
+class Chien: def init(self, nom, age):
+    self.nom = nom
+    self.age = age
+```
 
-class Chien: def init(self, nom, age): self.nom = nom self.age = age
-
-`def aboyer(self):`
-    `print(f"{self.nom} dit: Woof!")`
+```
+def aboyer(self):
+    print(f"{self.nom} dit: Woof!")
+```
